@@ -96,8 +96,6 @@ for volumes, masks in train_loader:  # Your DataLoader
 python -m unittest discover -s tests -v
 ```
 
-## Citation and acknowledgments
+## Citation
 
 If you use BSA-Seg in your work, cite Zhou et al., *BSA-Seg: A Bi-level sparse attention network combining narrow band loss for multi-target medical image segmentation*, Neural Networks, 188, 107431, 2025. See [CITATION.cff](CITATION.cff) for the author list and DOI.
-
-BSAM adapts the bi-level routing attention design of [BiFormer](https://github.com/rayleizhu/BiFormer) (Zhu et al., CVPR 2023) to volumetric segmentation. The encoder–decoder follows the [U-Net](https://arxiv.org/abs/1505.04597) design. `DiceNBLoss` includes code adapted from MONAI. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for license and attribution details.

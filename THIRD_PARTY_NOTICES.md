@@ -8,4 +8,6 @@ The original copyright and permission notice are in [LICENSES/BiFormer-MIT.txt](
 
 ## MONAI
 
-The Dice component in `bsa_seg/losses.py` descends from [MONAI 1.0.1's DiceLoss](https://github.com/Project-MONAI/MONAI/blob/1.0.1/monai/losses/dice.py), copyright MONAI Consortium. The BSA-Seg narrow-band term was extracted from the supplied `edge.py` by zhouz. The extracted loss uses PyTorch directly for one-hot encoding, pooling, and reductions. See [LICENSES/MONAI-Apache-2.0.txt](LICENSES/MONAI-Apache-2.0.txt) for the Apache 2.0 license that applies to the loss module.
+Copyright (c) MONAI Consortium
+
+The Dice component in `bsa_seg/losses.py` is adapted from [MONAI 1.0.1's DiceLoss](https://github.com/Project-MONAI/MONAI/blob/1.0.1/monai/losses/dice.py). The narrow-band term comes from BSA-Seg's `edge.py`, which credits zhouz as its original author. The extracted loss uses PyTorch directly for one-hot encoding, pooling, and reductions. See [LICENSES/MONAI-Apache-2.0.txt](LICENSES/MONAI-Apache-2.0.txt) for the Apache 2.0 license that applies to the loss module.

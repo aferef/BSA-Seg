@@ -1,8 +1,4 @@
-"""Volumetric bi-level sparse attention for BSA-Seg.
-
-The routing design adapts BiFormer's bi-level routing attention (Zhu et al.,
-CVPR 2023). See THIRD_PARTY_NOTICES.md and LICENSES/BiFormer-MIT.txt.
-"""
+"""Volumetric bi-level sparse attention for BSA-Seg."""
 
 from warnings import warn
 

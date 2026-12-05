@@ -1,7 +1,5 @@
-# Copyright (c) MONAI Consortium, for the Dice loss code adapted from MONAI.
 # SPDX-License-Identifier: Apache-2.0
-# Extracted from BSA-Seg's edge.py (original author: zhouz).
-# Modified to use PyTorch directly and validate volumetric inputs.
+# Modified for standalone PyTorch training. See THIRD_PARTY_NOTICES.md.
 """Dice and narrow-band loss for BSA-Seg training."""
 
 from typing import Callable
