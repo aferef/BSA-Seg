@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the BSA-Seg paper."
+type: software
+title: "BSA-Seg"
+version: 0.1.0
+authors:
+  - name: "BSA-Seg contributors"
+preferred-citation:
+  type: article
+  title: "BSA-Seg: A Bi-level sparse attention network combining narrow band loss for multi-target medical image segmentation"
+  authors:
+    - family-names: Zhou
+      given-names: Zhiyong
+    - family-names: Zhou
+      given-names: Zhechen
+    - family-names: Qian
+      given-names: Xusheng
+    - family-names: Hu
+      given-names: Jisu
+    - family-names: Peng
+      given-names: Bo
+    - family-names: Geng
+      given-names: Chen
+    - family-names: Dai
+      given-names: Bin
+    - family-names: Huang
+      given-names: He
+    - family-names: Zhang
+      given-names: Wenbin
+    - family-names: Dai
+      given-names: Yakang
+  journal: "Neural Networks"
+  volume: 188
+  year: 2025
+  doi: "10.1016/j.neunet.2025.107431"

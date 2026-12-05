@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bsa-seg"
+version = "0.1.0"
+description = "Volumetric BSA-Seg, bi-level sparse attention, and narrow-band loss in PyTorch"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT AND Apache-2.0"
+license-files = ["LICENSE", "LICENSES/*.txt", "THIRD_PARTY_NOTICES.md"]
+dependencies = ["torch>=2.0"]
+
+[project.urls]
+Paper = "https://doi.org/10.1016/j.neunet.2025.107431"
+
+[tool.setuptools]
+packages = ["bsa_seg"]
+py-modules = ["BSA_Seg", "BSAM"]
