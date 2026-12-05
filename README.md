@@ -1,6 +1,6 @@
 # BSA-Seg
 
-Official PyTorch implementation of the BSA-Seg network, its bi-level sparse attention module (BSAM), and the Dice plus narrow-band training loss. The network pairs a 3D encoder–decoder with BSAM at two encoder resolutions.
+PyTorch implementation of the BSA-Seg network, its bi-level sparse attention module (BSAM), and the Dice plus narrow-band training loss. The network pairs a 3D encoder–decoder with BSAM at two encoder resolutions.
 
 [Paper · Neural Networks, 188, 107431 (2025)](https://doi.org/10.1016/j.neunet.2025.107431)
 
